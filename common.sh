@@ -7,6 +7,7 @@ sudo chown -R ec2-user:ec2-user $LOGS_FOLDER
 sudo chmod -R $LOGS_FOLDER
 LOGS_FILE="$LOGS_FOLDER/$0.log"
 TIMESTAMP=$(date "+%Y-%m-%d %H:%M:%S")
+SCRIPT_DIR=$PWD
 
 USERID=$(id -u)
 R="\e[31m"
