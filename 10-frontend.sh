@@ -28,3 +28,5 @@ systemctl restart nginx &>> $LOGS_FILE
 systemctl enable nginx
 VALIDATE $? "Restarting n Enabling service" 
 
+print_total_time
+
