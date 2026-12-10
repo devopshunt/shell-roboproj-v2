@@ -24,7 +24,7 @@ VALIDATE $? "Removing default config"
 cp $SCRIPT_DIR/nginx.conf /etc/nginx/nginx.conf &>> $LOGS_FILE
 VALIDATE $? "Copying custom config file"
 
-
+systemctl restart nginx &>> $LOGS_FILE
 systemctl enable nginx
-app_restart
-print_total_time
+VALIDATE $? "Restarting n Enabling service" 
+
